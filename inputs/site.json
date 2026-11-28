@@ -1,0 +1,29 @@
+{
+  "edges": {
+    "L/M": [
+      "L",
+      "M"
+    ],
+    "M/R": [
+      "M",
+      "R"
+    ]
+  },
+  "screens": {
+    "L": {
+      "slots": 2
+    },
+    "M": {
+      "slots": 1
+    },
+    "R": {
+      "slots": 2
+    }
+  },
+  "probe": {
+    "units": 1,
+    "move_s": 15,
+    "calibrated_until": 74
+  },
+  "tolerance": 2.2
+}

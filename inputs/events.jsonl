@@ -1,0 +1,21 @@
+{"received": 0, "kind": "active", "source": "L", "data": {"source": "sdr", "lut": "L1", "actual": 0}}
+{"received": 0, "kind": "active", "source": "M", "data": {"source": "sdr", "lut": "M1", "actual": 0}}
+{"received": 0, "kind": "active", "source": "R", "data": {"source": "sdr", "lut": "R1", "actual": 0}}
+{"received": 4, "kind": "read", "source": "probe", "data": {"edge": "L/M", "at": 4, "mode": "sdr", "luts": ["L1", "M1"], "delta": 1.3}}
+{"received": 6, "kind": "read", "source": "probe", "data": {"edge": "M/R", "at": 6, "mode": "sdr", "luts": ["M1", "R1"], "delta": 1.9}}
+{"received": 9, "kind": "sign", "source": "desk", "data": {"id": "old-room", "mode": "sdr", "edges": ["L/M", "M/R"]}}
+{"received": 12, "kind": "request", "source": "desk", "data": {"id": "hdr-show", "mode": "hdr", "edges": ["L/M", "M/R"], "by": 56}}
+{"received": 13, "kind": "load", "source": "L", "data": {"lut": "L2", "mode": "hdr"}}
+{"received": 14, "kind": "load", "source": "M", "data": {"lut": "M2", "mode": "hdr"}}
+{"received": 21, "kind": "active", "source": "L", "data": {"lut": "L2", "source": "hdr", "actual": 20}}
+{"received": 23, "kind": "offline", "source": "M", "data": {}}
+{"received": 27, "kind": "active", "source": "R", "data": {"lut": "R2", "source": "hdr", "actual": 26}}
+{"received": 31, "kind": "read", "source": "probe", "data": {"edge": "L/M", "at": 30, "mode": "hdr", "luts": ["L2", "M2"], "delta": 1.5}}
+{"received": 45, "kind": "read", "source": "probe", "data": {"edge": "M/R", "at": 44, "mode": "hdr", "luts": ["M2", "R2"], "delta": 3.9}}
+{"received": 49, "kind": "read", "source": "probe", "data": {"edge": "L/M", "at": 10, "mode": "sdr", "luts": ["L1", "M1"], "delta": 1}}
+{"received": 53, "kind": "online", "source": "M", "data": {"lut": "M2", "source": "hdr", "actual": 29}}
+{"received": 57, "kind": "request", "source": "desk", "data": {"id": "retune", "screen": "M", "from": "M2", "to": "M3", "by": 88}}
+{"received": 77, "kind": "calibrated", "source": "probe", "data": {"id": "cp2", "actual": 75, "until": 115}}
+{"received": 81, "kind": "active", "source": "M", "data": {"lut": "M3", "source": "hdr", "actual": 79}}
+{"received": 83, "kind": "read", "source": "probe", "data": {"edge": "M/R", "at": 82, "mode": "hdr", "luts": ["M3", "R2"], "delta": 1.6}}
+{"received": 100, "kind": "read", "source": "probe", "data": {"edge": "L/M", "at": 99, "mode": "hdr", "luts": ["L2", "M3"], "delta": 1.9}}
